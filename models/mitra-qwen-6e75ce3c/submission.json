@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "submission_id": "6e75ce3c-6a9e-4106-a0c3-5fc90bf69e0f",
+  "challenge_id": "f8725cd5-8e32-4c92-a6b1-2375fb9379b8",
+  "type": "model",
+  "name": "Mitra-Qwen",
+  "description": "This is OCR model trained by Dharmamitra. It is fine tuned on Qwen3.5-0.8B.",
+  "submitter": "kaldantenzin19",
+  "scorer_name": "cer",
+  "headline_metric": 0.07318631515503009,
+  "public_summary": [
+    {
+      "key": "median",
+      "label": "Median CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.019194163828014213
+    },
+    {
+      "key": "catastrophic_rate",
+      "label": "Catastrophic pages (CER > 50%)",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.029661016949152543
+    },
+    {
+      "key": "corpus",
+      "label": "Corpus CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.08820942499715297
+    }
+  ],
+  "preferred_model": null,
+  "model_link": "https://huggingface.co/buddhist-nlp/bdrc-mitra-ocr-qwen35-0.8b",
+  "license": null,
+  "created_at": "2026-12-14T07:06:36.277965Z"
+}
