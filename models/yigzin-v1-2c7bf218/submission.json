@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "submission_id": "2c7bf218-7186-48da-a2fb-18879bed0817",
+  "challenge_id": "f8725cd5-8e32-4c92-a6b1-2375fb9379b8",
+  "type": "model",
+  "name": "Yigzin-v1",
+  "description": "This model is from BDRC. It is fine tuned on Paddle VLM.",
+  "submitter": "kaldantenzin19",
+  "scorer_name": "cer",
+  "headline_metric": 0.03207452729168143,
+  "public_summary": [
+    {
+      "key": "median",
+      "label": "Median CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.009573961025866651
+    },
+    {
+      "key": "catastrophic_rate",
+      "label": "Catastrophic pages (CER > 50%)",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.006355932203389831
+    },
+    {
+      "key": "corpus",
+      "label": "Corpus CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.03749112575143381
+    }
+  ],
+  "preferred_model": null,
+  "model_link": "https://huggingface.co/BDRC/tibetan-ocr",
+  "license": null,
+  "created_at": "2026-12-14T07:00:39.523191Z"
+}
