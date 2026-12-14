@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "submission_id": "f4785ce8-5e77-4da3-8bf0-e221b5086c79",
+  "challenge_id": "f8725cd5-8e32-4c92-a6b1-2375fb9379b8",
+  "type": "model",
+  "name": "Google Vision Stable",
+  "description": "This is OCR model by Google.",
+  "submitter": "kaldantenzin19",
+  "scorer_name": "cer",
+  "headline_metric": 0.22251116836671483,
+  "public_summary": [
+    {
+      "key": "median",
+      "label": "Median CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.16826445385747477
+    },
+    {
+      "key": "catastrophic_rate",
+      "label": "Catastrophic pages (CER > 50%)",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.09110169491525423
+    },
+    {
+      "key": "corpus",
+      "label": "Corpus CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.21923815938998475
+    }
+  ],
+  "preferred_model": null,
+  "model_link": "https://cloud.google.com/vision",
+  "license": null,
+  "created_at": "2026-12-14T07:09:19.327660Z"
+}
