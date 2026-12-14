@@ -1,25 +1,30 @@
 {
   "schema_version": 1,
-  "id": "example",
-  "title": "Example challenge",
-  "description": "Placeholder. The sync worker overwrites this file when it creates a challenge repo from the template.",
+  "id": "f8725cd5-8e32-4c92-a6b1-2375fb9379b8",
+  "title": "Yigzin Challange",
+  "description": "Yigzin is OCR in Tibetan. This challenge uses the BDRC Yigzin Benchmark, an open set of 472 hand-transcribed Tibetan page images with Unicode ground truth. The pages cover a wide range of materials: manuscripts, woodblock prints, typewritten pages, and modern digital fonts. They include both Uchen and Ume scripts and their style families, such as Pedri, Gyuyig, Druma, Tsugdri and Danyig. Every page is tagged with its period, rarity and legibility, so you can see where a model does well and where it struggles. Submissions are scored by Character Error Rate (CER), averaged across all pages, after the text is normalized with botok. The transcriptions and metadata are released under CC0, and the benchmark is meant to push Tibetan OCR forward across the full variety of Tibetan writing.",
   "category": "OCR",
   "scorer": {
     "name": "cer",
-    "label": "Character Error Rate",
+    "label": "Character Error Rate (CER)",
     "direction": "lower_is_better",
-    "params": { "language": "bo" },
-    "package_version": "0.0.0"
+    "params": {
+      "language": "bo"
+    },
+    "package_version": "0.3.2"
   },
   "data": {
     "id_field": "id",
     "inputs": "data/inputs.jsonl",
     "inputs_url": null,
-    "media_url": null,
+    "media_url": "https://pecha-tool-evaluation.s3.ap-south-1.amazonaws.com/evalai/public/challenges/f8725cd5-8e32-4c92-a6b1-2375fb9379b8/3be37d95adb8424ba9d8e60aa5f3f4b4/media.zip",
     "sample_submission": "data/sample_submission.jsonl"
   },
   "submission_format": {
     "file_type": "jsonl",
-    "fields": ["id", "prediction"]
+    "fields": [
+      "id",
+      "prediction"
+    ]
   }
 }
