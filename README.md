@@ -1,6 +1,6 @@
-# Yigzin Challange
+# YigZin Challange
 
-Yigzin is OCR in Tibetan. This challenge uses the BDRC Yigzin Benchmark, an open set of 472 hand-transcribed Tibetan page images with Unicode ground truth. The pages cover a wide range of materials: manuscripts, woodblock prints, typewritten pages, and modern digital fonts. They include both Uchen and Ume scripts and their style families, such as Pedri, Gyuyig, Druma, Tsugdri and Danyig. Every page is tagged with its period, rarity and legibility, so you can see where a model does well and where it struggles. Submissions are scored by Character Error Rate (CER), averaged across all pages, after the text is normalized with botok. The transcriptions and metadata are released under CC0, and the benchmark is meant to push Tibetan OCR forward across the full variety of Tibetan writing.
+YigZin is OCR in Tibetan. This challenge uses the BDRC Yigzin Benchmark, an open set of 472 hand-transcribed Tibetan page images with Unicode ground truth. The pages cover a wide range of materials: manuscripts, woodblock prints, typewritten pages, and modern digital fonts. They include both Uchen and Ume scripts and their style families, such as Pedri, Gyuyig, Druma, Tsugdri and Danyig. Every page is tagged with its period, rarity and legibility, so you can see where a model does well and where it struggles. Submissions are scored by Character Error Rate (CER), averaged across all pages, after the text is normalized with botok. The transcriptions and metadata are released under CC0, and the benchmark is meant to push Tibetan OCR forward across the full variety of Tibetan writing.
 
 - Category: OCR
 - Scorer: Character Error Rate (CER) (`cer`), lower is better
