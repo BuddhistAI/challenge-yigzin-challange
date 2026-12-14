@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "submission_id": "91482c6a-8746-40c8-b25d-07699c80b250",
+  "challenge_id": "f8725cd5-8e32-4c92-a6b1-2375fb9379b8",
+  "type": "model",
+  "name": "Gemini-3-pro-preview",
+  "description": "This submission is running the benchmark on the Gemini 3 pro preview.",
+  "submitter": "kaldantenzin19",
+  "scorer_name": "cer",
+  "headline_metric": 0.3937324491926949,
+  "public_summary": [
+    {
+      "key": "median",
+      "label": "Median CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.2654042573501336
+    },
+    {
+      "key": "catastrophic_rate",
+      "label": "Catastrophic pages (CER > 50%)",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.4088983050847458
+    },
+    {
+      "key": "corpus",
+      "label": "Corpus CER",
+      "format": {
+        "style": "percent",
+        "decimals": 2
+      },
+      "value": 0.41746161357463213
+    }
+  ],
+  "preferred_model": null,
+  "model_link": "https://aistudio.google.com/docs/models/gemini-3-pro-preview",
+  "license": null,
+  "created_at": "2026-12-14T07:20:29.624841Z"
+}
